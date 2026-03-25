@@ -1,0 +1,11 @@
+{
+  "name": "oop-habits-app",
+  "version": "1.0.0",
+  "description": "Practices in OOP",
+  "main": "src/app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "license": "MIT",
+  "type": "commonjs"
+}
